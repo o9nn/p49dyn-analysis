@@ -6,8 +6,8 @@ showing the triadic structure of System-6.
 """
 
 from collections import defaultdict
-from itertools import combinations
 import json
+from pathlib import Path
 
 # The 11 free trees with 7 nodes, represented as edge lists
 # Each tree is labeled by its structure type
@@ -41,9 +41,9 @@ FREE_TREES_7 = {
     #     o-o
     "T3_mid_branch": {
         "edges": [(0,1), (1,2), (2,3), (3,4), (2,5), (5,6)],
-        "description": "Chain with branch at center extending",
+        "description": "Three arms of length 2 (spider 2,2,2)",
         "max_degree": 3,
-        "diameter": 5,
+        "diameter": 4,
         "structure": "Y-extended"
     },
     
@@ -55,7 +55,7 @@ FREE_TREES_7 = {
     #     o-o
     "T4_double_branch": {
         "edges": [(0,1), (1,2), (2,3), (2,4), (4,5), (5,6)],
-        "description": "Double branch from center",
+        "description": "Three arms of length 1, 2, 3 (spider 1,2,3)",
         "max_degree": 3,
         "diameter": 5,
         "structure": "extended-Y"
@@ -69,7 +69,7 @@ FREE_TREES_7 = {
     #     o
     "T5_star_tail": {
         "edges": [(0,1), (1,2), (2,3), (3,4), (2,5), (2,6)],
-        "description": "3-star with extended tail",
+        "description": "4-star with two arms extended",
         "max_degree": 4,
         "diameter": 4,
         "structure": "star-chain"
@@ -85,7 +85,7 @@ FREE_TREES_7 = {
         "edges": [(0,1), (1,2), (2,3), (3,4), (1,5), (1,6)],
         "description": "Fork structure",
         "max_degree": 4,
-        "diameter": 5,
+        "diameter": 4,
         "structure": "fork"
     },
     
@@ -117,34 +117,32 @@ FREE_TREES_7 = {
         "structure": "caterpillar"
     },
     
-    # Tree 9: 4-star with 2 extensions
-    #   o
+    # Tree 9: 5-star with one arm extended
+    #   2 3
+    #   |/
+    # 0-1-4-5
     #   |
-    # o-o-o
-    #   |
-    #   o-o
-    #   |
-    #   o
+    #   6
     "T9_extended_star": {
         "edges": [(0,1), (1,2), (1,3), (1,4), (4,5), (1,6)],
-        "description": "4-star with one extension",
+        "description": "5-star with one extension",
         "max_degree": 5,
-        "diameter": 4,
+        "diameter": 3,
         "structure": "extended-star"
     },
     
-    # Tree 10: Binary tree shape
-    #     o
-    #    /|\
-    #   o o o
-    #  /|
-    # o o
-    "T10_binary": {
-        "edges": [(0,1), (0,2), (0,3), (1,4), (1,5), (3,6)],
-        "description": "Near-binary tree",
-        "max_degree": 3,
-        "diameter": 4,
-        "structure": "binary"
+    # Tree 10: Double star (two adjacent hubs)
+    # 1       5
+    #  \     /
+    # 2-0---4
+    #  /     \
+    # 3       6
+    "T10_double_star": {
+        "edges": [(0,1), (0,2), (0,3), (0,4), (4,5), (4,6)],
+        "description": "Two adjacent hubs with 3 and 2 leaves",
+        "max_degree": 4,
+        "diameter": 3,
+        "structure": "double-star"
     },
     
     # Tree 11: 6-star (maximum branching)
@@ -170,37 +168,22 @@ def get_node_degrees(edges, n=7):
         degrees[v] += 1
     return dict(degrees)
 
+def canonical_form(edges, root, parent=None):
+    """Nested-tuple form of the tree seen from root; equal iff isomorphic."""
+    neighbors = [v if u == root else u for u, v in edges if root in (u, v)]
+    return tuple(sorted(canonical_form(edges, nb, root) for nb in neighbors if nb != parent))
+
 def get_automorphism_orbits(edges, n=7):
     """
-    Determine which nodes are equivalent under automorphism.
-    Returns groups of equivalent nodes.
+    Group nodes that are equivalent under automorphism.
+    
+    Two nodes are equivalent exactly when rooting the tree at either one
+    gives the same rooted tree, so nodes are grouped by canonical form.
     """
-    degrees = get_node_degrees(edges, n)
-    
-    # Group nodes by degree first
-    degree_groups = defaultdict(list)
+    orbits = defaultdict(list)
     for node in range(n):
-        degree_groups[degrees.get(node, 0)].append(node)
-    
-    # Further refine by neighborhood structure
-    # (simplified - full automorphism detection would need more)
-    orbits = []
-    for deg, nodes in degree_groups.items():
-        if len(nodes) == 1:
-            orbits.append(nodes)
-        else:
-            # Check if nodes have same neighborhood degree sequence
-            node_signatures = {}
-            for node in nodes:
-                neighbors = [v for u, v in edges if u == node] + [u for u, v in edges if v == node]
-                neighbor_degrees = sorted([degrees[nb] for nb in neighbors])
-                sig = tuple(neighbor_degrees)
-                if sig not in node_signatures:
-                    node_signatures[sig] = []
-                node_signatures[sig].append(node)
-            orbits.extend(node_signatures.values())
-    
-    return orbits
+        orbits[canonical_form(edges, node)].append(node)
+    return list(orbits.values())
 
 def count_rooted_trees_from_free(tree_data):
     """
@@ -212,71 +195,23 @@ def count_rooted_trees_from_free(tree_data):
     orbits = get_automorphism_orbits(tree_data["edges"])
     return len(orbits), orbits
 
-def classify_rooted_tree(tree_name, root_node, edges, n=7):
+def classify_rooted_tree(root_node, edges, n=7):
     """
-    Classify a rooted tree into objective, subjective, or coordination
-    based on its structural properties.
+    Classify a rooted tree by what is attached to its root.
     
-    Classification criteria:
-    - Objective (Secondness): Trees with external/outward branching structure
-    - Subjective (Firstness): Trees with internal/nested structure  
-    - Coordination (Thirdness): Trees with balanced/mediating structure
+    - Objective (Secondness), open: the root has a leaf child
+    - Subjective (Firstness), closed: the root has exactly one child
+    - Coordination (Thirdness), bridge: neither
+    
+    For n=7 this splits the 48 trees exactly 20/20/8.
     """
     degrees = get_node_degrees(edges, n)
-    root_degree = degrees.get(root_node, 0)
-    
-    # Calculate tree depth from root
-    def get_depth(node, parent, depth):
-        max_d = depth
-        for u, v in edges:
-            if u == node and v != parent:
-                max_d = max(max_d, get_depth(v, node, depth + 1))
-            elif v == node and u != parent:
-                max_d = max(max_d, get_depth(u, node, depth + 1))
-        return max_d
-    
-    depth = get_depth(root_node, -1, 0)
-    
-    # Calculate branching factor at root
-    root_children = sum(1 for u, v in edges if u == root_node or v == root_node)
-    
-    # Calculate balance (ratio of subtree sizes)
-    def subtree_size(node, parent):
-        size = 1
-        for u, v in edges:
-            if u == node and v != parent:
-                size += subtree_size(v, node)
-            elif v == node and u != parent:
-                size += subtree_size(u, node)
-        return size
-    
-    subtree_sizes = []
-    for u, v in edges:
-        if u == root_node:
-            subtree_sizes.append(subtree_size(v, root_node))
-        elif v == root_node:
-            subtree_sizes.append(subtree_size(u, root_node))
-    
-    if subtree_sizes:
-        balance = min(subtree_sizes) / max(subtree_sizes) if max(subtree_sizes) > 0 else 1
-    else:
-        balance = 1
-    
-    # Classification logic
-    # High depth, low branching at root -> Subjective (nested, internal)
-    # Low depth, high branching at root -> Objective (spread, external)
-    # Balanced structure -> Coordination (mediating)
-    
-    if balance > 0.7 and root_children >= 2:
-        return "coordination"
-    elif depth >= 4 and root_children <= 2:
-        return "subjective"
-    elif root_children >= 3 and depth <= 3:
+    children = [v if u == root_node else u for u, v in edges if root_node in (u, v)]
+    if any(degrees[child] == 1 for child in children):
         return "objective"
-    elif depth > n // 2:
+    if len(children) == 1:
         return "subjective"
-    else:
-        return "objective"
+    return "coordination"
 
 def analyze_all_trees():
     """Analyze all 11 free trees and their rooted variants."""
@@ -309,7 +244,7 @@ def analyze_all_trees():
         # Generate each rooted variant
         for orbit_idx, orbit in enumerate(orbits):
             root_node = orbit[0]  # Representative of the orbit
-            classification = classify_rooted_tree(tree_name, root_node, tree_data["edges"])
+            classification = classify_rooted_tree(root_node, tree_data["edges"])
             
             rooted_tree = {
                 "id": total_rooted + 1,
@@ -372,18 +307,18 @@ def print_detailed_analysis(results):
     print(f"  - Subjective (Firstness): {results['summary']['subjective']}")
     print(f"  - Coordination (Thirdness): {results['summary']['coordination']}")
     
-    # Check if we get 48
-    if results['summary']['total_rooted'] != 48:
-        print(f"\nNOTE: Got {results['summary']['total_rooted']} rooted trees, expected 48")
-        print("This is because our simplified automorphism detection may not be exact.")
-        print("The mathematical fact remains: A000081(7) = 48")
 
 if __name__ == "__main__":
     results = analyze_all_trees()
+    
+    # All 11 trees must differ, and rooting them must give all 48 rooted trees
+    rooted = {canonical_form(t["edges"], node) for t in FREE_TREES_7.values() for node in range(7)}
+    assert len(rooted) == results["summary"]["total_rooted"] == 48
+    
     print_detailed_analysis(results)
     
     # Save results to JSON
-    with open("/home/ubuntu/analysis/tree_mapping_results.json", "w") as f:
-        json.dump(results, f, indent=2)
+    output = Path(__file__).with_name("tree_mapping_results.json")
+    output.write_text(json.dumps(results, indent=2))
     
-    print("\n\nResults saved to /home/ubuntu/analysis/tree_mapping_results.json")
+    print(f"\n\nResults saved to {output}")

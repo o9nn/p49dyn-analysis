@@ -5,7 +5,7 @@
       "structure": "chain",
       "max_degree": 2,
       "diameter": 6,
-      "num_rooted_variants": 3,
+      "num_rooted_variants": 4,
       "automorphism_orbits": [
         [
           0,
@@ -17,8 +17,10 @@
         ],
         [
           2,
-          3,
           4
+        ],
+        [
+          3
         ]
       ]
     },
@@ -33,10 +35,6 @@
           0
         ],
         [
-          5,
-          6
-        ],
-        [
           1
         ],
         [
@@ -47,14 +45,18 @@
         ],
         [
           4
+        ],
+        [
+          5,
+          6
         ]
       ]
     },
     "T3_mid_branch": {
-      "description": "Chain with branch at center extending",
+      "description": "Three arms of length 2 (spider 2,2,2)",
       "structure": "Y-extended",
       "max_degree": 3,
-      "diameter": 5,
+      "diameter": 4,
       "num_rooted_variants": 3,
       "automorphism_orbits": [
         [
@@ -73,21 +75,23 @@
       ]
     },
     "T4_double_branch": {
-      "description": "Double branch from center",
+      "description": "Three arms of length 1, 2, 3 (spider 1,2,3)",
       "structure": "extended-Y",
       "max_degree": 3,
       "diameter": 5,
-      "num_rooted_variants": 6,
+      "num_rooted_variants": 7,
       "automorphism_orbits": [
         [
-          0,
-          6
-        ],
-        [
-          3
+          0
         ],
         [
           1
+        ],
+        [
+          2
+        ],
+        [
+          3
         ],
         [
           4
@@ -96,12 +100,12 @@
           5
         ],
         [
-          2
+          6
         ]
       ]
     },
     "T5_star_tail": {
-      "description": "3-star with extended tail",
+      "description": "4-star with two arms extended",
       "structure": "star-chain",
       "max_degree": 4,
       "diameter": 4,
@@ -112,15 +116,15 @@
           4
         ],
         [
-          5,
-          6
-        ],
-        [
           1,
           3
         ],
         [
           2
+        ],
+        [
+          5,
+          6
         ]
       ]
     },
@@ -128,16 +132,13 @@
       "description": "Fork structure",
       "structure": "fork",
       "max_degree": 4,
-      "diameter": 5,
+      "diameter": 4,
       "num_rooted_variants": 5,
       "automorphism_orbits": [
         [
           0,
           5,
           6
-        ],
-        [
-          4
         ],
         [
           1
@@ -147,6 +148,9 @@
         ],
         [
           3
+        ],
+        [
+          4
         ]
       ]
     },
@@ -177,7 +181,7 @@
       "structure": "caterpillar",
       "max_degree": 3,
       "diameter": 4,
-      "num_rooted_variants": 5,
+      "num_rooted_variants": 6,
       "automorphism_orbits": [
         [
           0
@@ -190,19 +194,21 @@
         ],
         [
           3,
-          5,
           6
         ],
         [
           4
+        ],
+        [
+          5
         ]
       ]
     },
     "T9_extended_star": {
-      "description": "4-star with one extension",
+      "description": "5-star with one extension",
       "structure": "extended-star",
       "max_degree": 5,
-      "diameter": 4,
+      "diameter": 3,
       "num_rooted_variants": 4,
       "automorphism_orbits": [
         [
@@ -212,39 +218,37 @@
           6
         ],
         [
-          5
-        ],
-        [
           1
         ],
         [
           4
+        ],
+        [
+          5
         ]
       ]
     },
-    "T10_binary": {
-      "description": "Near-binary tree",
-      "structure": "binary",
-      "max_degree": 3,
-      "diameter": 4,
-      "num_rooted_variants": 5,
+    "T10_double_star": {
+      "description": "Two adjacent hubs with 3 and 2 leaves",
+      "structure": "double-star",
+      "max_degree": 4,
+      "diameter": 3,
+      "num_rooted_variants": 4,
       "automorphism_orbits": [
         [
           0
         ],
         [
-          1
-        ],
-        [
+          1,
           2,
-          4,
-          5
-        ],
-        [
-          6
-        ],
-        [
           3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
         ]
       ]
     },
@@ -283,30 +287,30 @@
       "source_free_tree": "T1_linear",
       "root_node": 1,
       "orbit_size": 2,
-      "classification": "subjective",
+      "classification": "objective",
       "structure": "chain"
     },
     {
       "id": 3,
       "source_free_tree": "T1_linear",
       "root_node": 2,
-      "orbit_size": 3,
-      "classification": "subjective",
+      "orbit_size": 2,
+      "classification": "coordination",
       "structure": "chain"
     },
     {
       "id": 4,
-      "source_free_tree": "T2_end_branch",
-      "root_node": 0,
+      "source_free_tree": "T1_linear",
+      "root_node": 3,
       "orbit_size": 1,
-      "classification": "subjective",
-      "structure": "near-linear"
+      "classification": "coordination",
+      "structure": "chain"
     },
     {
       "id": 5,
       "source_free_tree": "T2_end_branch",
-      "root_node": 5,
-      "orbit_size": 2,
+      "root_node": 0,
+      "orbit_size": 1,
       "classification": "subjective",
       "structure": "near-linear"
     },
@@ -315,7 +319,7 @@
       "source_free_tree": "T2_end_branch",
       "root_node": 1,
       "orbit_size": 1,
-      "classification": "subjective",
+      "classification": "objective",
       "structure": "near-linear"
     },
     {
@@ -323,7 +327,7 @@
       "source_free_tree": "T2_end_branch",
       "root_node": 2,
       "orbit_size": 1,
-      "classification": "objective",
+      "classification": "coordination",
       "structure": "near-linear"
     },
     {
@@ -339,11 +343,19 @@
       "source_free_tree": "T2_end_branch",
       "root_node": 4,
       "orbit_size": 1,
-      "classification": "subjective",
+      "classification": "objective",
       "structure": "near-linear"
     },
     {
       "id": 10,
+      "source_free_tree": "T2_end_branch",
+      "root_node": 5,
+      "orbit_size": 2,
+      "classification": "subjective",
+      "structure": "near-linear"
+    },
+    {
+      "id": 11,
       "source_free_tree": "T3_mid_branch",
       "root_node": 0,
       "orbit_size": 3,
@@ -351,7 +363,7 @@
       "structure": "Y-extended"
     },
     {
-      "id": 11,
+      "id": 12,
       "source_free_tree": "T3_mid_branch",
       "root_node": 1,
       "orbit_size": 3,
@@ -359,7 +371,7 @@
       "structure": "Y-extended"
     },
     {
-      "id": 12,
+      "id": 13,
       "source_free_tree": "T3_mid_branch",
       "root_node": 2,
       "orbit_size": 1,
@@ -367,17 +379,9 @@
       "structure": "Y-extended"
     },
     {
-      "id": 13,
-      "source_free_tree": "T4_double_branch",
-      "root_node": 0,
-      "orbit_size": 2,
-      "classification": "subjective",
-      "structure": "extended-Y"
-    },
-    {
       "id": 14,
       "source_free_tree": "T4_double_branch",
-      "root_node": 3,
+      "root_node": 0,
       "orbit_size": 1,
       "classification": "subjective",
       "structure": "extended-Y"
@@ -387,13 +391,13 @@
       "source_free_tree": "T4_double_branch",
       "root_node": 1,
       "orbit_size": 1,
-      "classification": "subjective",
+      "classification": "objective",
       "structure": "extended-Y"
     },
     {
       "id": 16,
       "source_free_tree": "T4_double_branch",
-      "root_node": 4,
+      "root_node": 2,
       "orbit_size": 1,
       "classification": "objective",
       "structure": "extended-Y"
@@ -401,7 +405,7 @@
     {
       "id": 17,
       "source_free_tree": "T4_double_branch",
-      "root_node": 5,
+      "root_node": 3,
       "orbit_size": 1,
       "classification": "subjective",
       "structure": "extended-Y"
@@ -409,13 +413,29 @@
     {
       "id": 18,
       "source_free_tree": "T4_double_branch",
-      "root_node": 2,
+      "root_node": 4,
+      "orbit_size": 1,
+      "classification": "coordination",
+      "structure": "extended-Y"
+    },
+    {
+      "id": 19,
+      "source_free_tree": "T4_double_branch",
+      "root_node": 5,
       "orbit_size": 1,
       "classification": "objective",
       "structure": "extended-Y"
     },
     {
-      "id": 19,
+      "id": 20,
+      "source_free_tree": "T4_double_branch",
+      "root_node": 6,
+      "orbit_size": 1,
+      "classification": "subjective",
+      "structure": "extended-Y"
+    },
+    {
+      "id": 21,
       "source_free_tree": "T5_star_tail",
       "root_node": 0,
       "orbit_size": 2,
@@ -423,15 +443,7 @@
       "structure": "star-chain"
     },
     {
-      "id": 20,
-      "source_free_tree": "T5_star_tail",
-      "root_node": 5,
-      "orbit_size": 2,
-      "classification": "objective",
-      "structure": "star-chain"
-    },
-    {
-      "id": 21,
+      "id": 22,
       "source_free_tree": "T5_star_tail",
       "root_node": 1,
       "orbit_size": 2,
@@ -439,7 +451,7 @@
       "structure": "star-chain"
     },
     {
-      "id": 22,
+      "id": 23,
       "source_free_tree": "T5_star_tail",
       "root_node": 2,
       "orbit_size": 1,
@@ -447,7 +459,15 @@
       "structure": "star-chain"
     },
     {
-      "id": 23,
+      "id": 24,
+      "source_free_tree": "T5_star_tail",
+      "root_node": 5,
+      "orbit_size": 2,
+      "classification": "subjective",
+      "structure": "star-chain"
+    },
+    {
+      "id": 25,
       "source_free_tree": "T6_fork",
       "root_node": 0,
       "orbit_size": 3,
@@ -455,25 +475,9 @@
       "structure": "fork"
     },
     {
-      "id": 24,
-      "source_free_tree": "T6_fork",
-      "root_node": 4,
-      "orbit_size": 1,
-      "classification": "subjective",
-      "structure": "fork"
-    },
-    {
-      "id": 25,
-      "source_free_tree": "T6_fork",
-      "root_node": 1,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "fork"
-    },
-    {
       "id": 26,
       "source_free_tree": "T6_fork",
-      "root_node": 2,
+      "root_node": 1,
       "orbit_size": 1,
       "classification": "objective",
       "structure": "fork"
@@ -481,13 +485,29 @@
     {
       "id": 27,
       "source_free_tree": "T6_fork",
+      "root_node": 2,
+      "orbit_size": 1,
+      "classification": "coordination",
+      "structure": "fork"
+    },
+    {
+      "id": 28,
+      "source_free_tree": "T6_fork",
       "root_node": 3,
       "orbit_size": 1,
       "classification": "objective",
       "structure": "fork"
     },
     {
-      "id": 28,
+      "id": 29,
+      "source_free_tree": "T6_fork",
+      "root_node": 4,
+      "orbit_size": 1,
+      "classification": "subjective",
+      "structure": "fork"
+    },
+    {
+      "id": 30,
       "source_free_tree": "T7_double_fork",
       "root_node": 0,
       "orbit_size": 4,
@@ -495,7 +515,7 @@
       "structure": "double-fork"
     },
     {
-      "id": 29,
+      "id": 31,
       "source_free_tree": "T7_double_fork",
       "root_node": 1,
       "orbit_size": 2,
@@ -503,7 +523,7 @@
       "structure": "double-fork"
     },
     {
-      "id": 30,
+      "id": 32,
       "source_free_tree": "T7_double_fork",
       "root_node": 2,
       "orbit_size": 1,
@@ -511,25 +531,9 @@
       "structure": "double-fork"
     },
     {
-      "id": 31,
-      "source_free_tree": "T8_caterpillar",
-      "root_node": 0,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "caterpillar"
-    },
-    {
-      "id": 32,
-      "source_free_tree": "T8_caterpillar",
-      "root_node": 1,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "caterpillar"
-    },
-    {
       "id": 33,
       "source_free_tree": "T8_caterpillar",
-      "root_node": 2,
+      "root_node": 0,
       "orbit_size": 1,
       "classification": "objective",
       "structure": "caterpillar"
@@ -537,13 +541,29 @@
     {
       "id": 34,
       "source_free_tree": "T8_caterpillar",
-      "root_node": 3,
-      "orbit_size": 3,
-      "classification": "subjective",
+      "root_node": 1,
+      "orbit_size": 1,
+      "classification": "objective",
       "structure": "caterpillar"
     },
     {
       "id": 35,
+      "source_free_tree": "T8_caterpillar",
+      "root_node": 2,
+      "orbit_size": 1,
+      "classification": "objective",
+      "structure": "caterpillar"
+    },
+    {
+      "id": 36,
+      "source_free_tree": "T8_caterpillar",
+      "root_node": 3,
+      "orbit_size": 2,
+      "classification": "subjective",
+      "structure": "caterpillar"
+    },
+    {
+      "id": 37,
       "source_free_tree": "T8_caterpillar",
       "root_node": 4,
       "orbit_size": 1,
@@ -551,23 +571,23 @@
       "structure": "caterpillar"
     },
     {
-      "id": 36,
+      "id": 38,
+      "source_free_tree": "T8_caterpillar",
+      "root_node": 5,
+      "orbit_size": 1,
+      "classification": "subjective",
+      "structure": "caterpillar"
+    },
+    {
+      "id": 39,
       "source_free_tree": "T9_extended_star",
       "root_node": 0,
       "orbit_size": 4,
-      "classification": "objective",
+      "classification": "subjective",
       "structure": "extended-star"
     },
     {
-      "id": 37,
-      "source_free_tree": "T9_extended_star",
-      "root_node": 5,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "extended-star"
-    },
-    {
-      "id": 38,
+      "id": 40,
       "source_free_tree": "T9_extended_star",
       "root_node": 1,
       "orbit_size": 1,
@@ -575,7 +595,7 @@
       "structure": "extended-star"
     },
     {
-      "id": 39,
+      "id": 41,
       "source_free_tree": "T9_extended_star",
       "root_node": 4,
       "orbit_size": 1,
@@ -583,67 +603,67 @@
       "structure": "extended-star"
     },
     {
-      "id": 40,
-      "source_free_tree": "T10_binary",
-      "root_node": 0,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "binary"
-    },
-    {
-      "id": 41,
-      "source_free_tree": "T10_binary",
-      "root_node": 1,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "binary"
-    },
-    {
       "id": 42,
-      "source_free_tree": "T10_binary",
-      "root_node": 2,
-      "orbit_size": 3,
-      "classification": "objective",
-      "structure": "binary"
+      "source_free_tree": "T9_extended_star",
+      "root_node": 5,
+      "orbit_size": 1,
+      "classification": "subjective",
+      "structure": "extended-star"
     },
     {
       "id": 43,
-      "source_free_tree": "T10_binary",
-      "root_node": 6,
+      "source_free_tree": "T10_double_star",
+      "root_node": 0,
       "orbit_size": 1,
-      "classification": "subjective",
-      "structure": "binary"
+      "classification": "objective",
+      "structure": "double-star"
     },
     {
       "id": 44,
-      "source_free_tree": "T10_binary",
-      "root_node": 3,
-      "orbit_size": 1,
-      "classification": "objective",
-      "structure": "binary"
+      "source_free_tree": "T10_double_star",
+      "root_node": 1,
+      "orbit_size": 3,
+      "classification": "subjective",
+      "structure": "double-star"
     },
     {
       "id": 45,
-      "source_free_tree": "T11_6star",
-      "root_node": 0,
+      "source_free_tree": "T10_double_star",
+      "root_node": 4,
       "orbit_size": 1,
-      "classification": "coordination",
-      "structure": "star"
+      "classification": "objective",
+      "structure": "double-star"
     },
     {
       "id": 46,
+      "source_free_tree": "T10_double_star",
+      "root_node": 5,
+      "orbit_size": 2,
+      "classification": "subjective",
+      "structure": "double-star"
+    },
+    {
+      "id": 47,
+      "source_free_tree": "T11_6star",
+      "root_node": 0,
+      "orbit_size": 1,
+      "classification": "objective",
+      "structure": "star"
+    },
+    {
+      "id": 48,
       "source_free_tree": "T11_6star",
       "root_node": 1,
       "orbit_size": 6,
-      "classification": "objective",
+      "classification": "subjective",
       "structure": "star"
     }
   ],
   "summary": {
     "total_free": 11,
-    "total_rooted": 46,
-    "objective": 23,
-    "subjective": 19,
-    "coordination": 4
+    "total_rooted": 48,
+    "objective": 20,
+    "subjective": 20,
+    "coordination": 8
   }
 }
