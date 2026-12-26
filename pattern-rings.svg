@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="1200" height="1040" fill="#fff"/>
+<text x="40.0" y="44.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">The 49 patterns as one centre and eight rings of six</text>
+<text x="40.0" y="72.0" font-size="15" fill="#666666" font-weight="400" text-anchor="start">Turn the First Order Chart by one place and every second-order pattern moves to the next one in its ring. Only Void stays.</text>
+<text x="200.0" y="132.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">The first-order patterns</text>
+<text x="200.0" y="151.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">the hexagon being turned</text>
+<polygon points="142.8,237.0 142.8,303.0 200.0,336.0 257.2,303.0 257.2,237.0 200.0,204.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="200" cy="270" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="200.0" y="290.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Source</text>
+<circle cx="142.8" cy="237.0" r="7" fill="#257de0"/>
+<text x="129.8" y="242.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Dynamics</text>
+<circle cx="142.8" cy="303.0" r="7" fill="#f47230"/>
+<text x="129.8" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Creativity</text>
+<circle cx="200.0" cy="336.0" r="7" fill="#257de0"/>
+<text x="200.0" y="360.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Exchange</text>
+<circle cx="257.2" cy="303.0" r="7" fill="#f47230"/>
+<text x="270.2" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Structure</text>
+<circle cx="257.2" cy="237.0" r="7" fill="#257de0"/>
+<text x="270.2" y="242.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Polarity</text>
+<circle cx="200.0" cy="204.0" r="7" fill="#f47230"/>
+<text x="200.0" y="191.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Rhythm</text>
+<text x="600.0" y="132.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">Source with each</text>
+<text x="600.0" y="151.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Source row</text>
+<polygon points="542.8,237.0 542.8,303.0 600.0,336.0 657.2,303.0 657.2,237.0 600.0,204.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="600" cy="270" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="600.0" y="290.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="542.8" cy="237.0" r="7" fill="#257de0"/>
+<text x="529.8" y="242.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Harmony</text>
+<circle cx="542.8" cy="303.0" r="7" fill="#f47230"/>
+<text x="529.8" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Elegance</text>
+<circle cx="600.0" cy="336.0" r="7" fill="#257de0"/>
+<text x="600.0" y="360.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Flow</text>
+<circle cx="657.2" cy="303.0" r="7" fill="#f47230"/>
+<text x="670.2" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Field</text>
+<circle cx="657.2" cy="237.0" r="7" fill="#257de0"/>
+<text x="670.2" y="234.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Masculine/</text>
+<text x="670.2" y="250.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Feminine</text>
+<circle cx="600.0" cy="204.0" r="7" fill="#f47230"/>
+<text x="600.0" y="191.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Resonance</text>
+<text x="1000.0" y="132.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">Each with Source</text>
+<text x="1000.0" y="151.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Source column</text>
+<polygon points="942.8,237.0 942.8,303.0 1000.0,336.0 1057.2,303.0 1057.2,237.0 1000.0,204.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="1000" cy="270" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="1000.0" y="290.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="942.8" cy="237.0" r="7" fill="#257de0"/>
+<text x="929.8" y="242.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Pattern</text>
+<circle cx="942.8" cy="303.0" r="7" fill="#f47230"/>
+<text x="929.8" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Autopoiesis</text>
+<circle cx="1000.0" cy="336.0" r="7" fill="#257de0"/>
+<text x="1000.0" y="360.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Power</text>
+<circle cx="1057.2" cy="303.0" r="7" fill="#f47230"/>
+<text x="1070.2" y="308.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Transformity</text>
+<circle cx="1057.2" cy="237.0" r="7" fill="#257de0"/>
+<text x="1070.2" y="242.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Resource</text>
+<circle cx="1000.0" cy="204.0" r="7" fill="#f47230"/>
+<text x="1000.0" y="191.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Energy</text>
+<text x="200.0" y="432.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">Each with itself</text>
+<text x="200.0" y="451.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">the diagonal</text>
+<polygon points="142.8,537.0 142.8,603.0 200.0,636.0 257.2,603.0 257.2,537.0 200.0,504.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="200" cy="570" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="200.0" y="590.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="142.8" cy="537.0" r="7" fill="#257de0"/>
+<text x="129.8" y="542.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">System</text>
+<circle cx="142.8" cy="603.0" r="7" fill="#f47230"/>
+<text x="129.8" y="608.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Emergence</text>
+<circle cx="200.0" cy="636.0" r="7" fill="#257de0"/>
+<text x="200.0" y="660.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Trade</text>
+<circle cx="257.2" cy="603.0" r="7" fill="#f47230"/>
+<text x="270.2" y="608.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Hierarchy</text>
+<circle cx="257.2" cy="537.0" r="7" fill="#257de0"/>
+<text x="270.2" y="534.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Concentration/</text>
+<text x="270.2" y="550.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Diffusion</text>
+<circle cx="200.0" cy="504.0" r="7" fill="#f47230"/>
+<text x="200.0" y="491.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Repetition</text>
+<text x="600.0" y="432.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">With the next round</text>
+<text x="600.0" y="451.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">one place on</text>
+<polygon points="542.8,537.0 542.8,603.0 600.0,636.0 657.2,603.0 657.2,537.0 600.0,504.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="600" cy="570" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="600.0" y="590.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="542.8" cy="537.0" r="7" fill="#257de0"/>
+<text x="529.8" y="542.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Evolution</text>
+<circle cx="542.8" cy="603.0" r="7" fill="#f47230"/>
+<text x="529.8" y="608.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Uniqueness</text>
+<circle cx="600.0" cy="636.0" r="7" fill="#257de0"/>
+<text x="600.0" y="660.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Network</text>
+<circle cx="657.2" cy="603.0" r="7" fill="#f47230"/>
+<text x="670.2" y="600.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Input/</text>
+<text x="670.2" y="616.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Output</text>
+<circle cx="657.2" cy="537.0" r="7" fill="#257de0"/>
+<text x="670.2" y="542.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Swing</text>
+<circle cx="600.0" cy="504.0" r="7" fill="#f47230"/>
+<text x="600.0" y="491.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Iterate</text>
+<text x="1000.0" y="432.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">With the one after</text>
+<text x="1000.0" y="451.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">two places on</text>
+<polygon points="942.8,537.0 942.8,603.0 1000.0,636.0 1057.2,603.0 1057.2,537.0 1000.0,504.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="1000" cy="570" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="1000.0" y="590.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="942.8" cy="537.0" r="7" fill="#257de0"/>
+<text x="929.8" y="542.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Process</text>
+<circle cx="942.8" cy="603.0" r="7" fill="#f47230"/>
+<text x="929.8" y="608.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Complexity</text>
+<circle cx="1000.0" cy="636.0" r="7" fill="#257de0"/>
+<text x="1000.0" y="660.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Flows/Stores</text>
+<circle cx="1057.2" cy="603.0" r="7" fill="#f47230"/>
+<text x="1070.2" y="608.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Cadence</text>
+<circle cx="1057.2" cy="537.0" r="7" fill="#257de0"/>
+<text x="1070.2" y="534.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Agency/</text>
+<text x="1070.2" y="550.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Communion</text>
+<circle cx="1000.0" cy="504.0" r="7" fill="#f47230"/>
+<text x="1000.0" y="491.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Seed</text>
+<text x="200.0" y="732.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">With its opposite</text>
+<text x="200.0" y="751.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">three places on</text>
+<polygon points="142.8,837.0 142.8,903.0 200.0,936.0 257.2,903.0 257.2,837.0 200.0,804.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="200" cy="870" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="200.0" y="890.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="142.8" cy="837.0" r="7" fill="#257de0"/>
+<text x="129.8" y="842.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Holarchy</text>
+<circle cx="142.8" cy="903.0" r="7" fill="#f47230"/>
+<text x="129.8" y="900.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Order/</text>
+<text x="129.8" y="916.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Chaos</text>
+<circle cx="200.0" cy="936.0" r="7" fill="#257de0"/>
+<text x="200.0" y="960.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Pulse</text>
+<circle cx="257.2" cy="903.0" r="7" fill="#f47230"/>
+<text x="270.2" y="908.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Synergy</text>
+<circle cx="257.2" cy="837.0" r="7" fill="#257de0"/>
+<text x="270.2" y="842.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Bifurcation</text>
+<circle cx="200.0" cy="804.0" r="7" fill="#f47230"/>
+<text x="200.0" y="791.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Cycle</text>
+<text x="600.0" y="732.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">Two places back</text>
+<text x="600.0" y="751.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">four places on</text>
+<polygon points="542.8,837.0 542.8,903.0 600.0,936.0 657.2,903.0 657.2,837.0 600.0,804.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="600" cy="870" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="600.0" y="890.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="542.8" cy="837.0" r="7" fill="#257de0"/>
+<text x="529.8" y="834.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Competition/</text>
+<text x="529.8" y="850.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Cooperation</text>
+<circle cx="542.8" cy="903.0" r="7" fill="#f47230"/>
+<text x="529.8" y="908.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Synchronisation</text>
+<circle cx="600.0" cy="936.0" r="7" fill="#257de0"/>
+<text x="600.0" y="960.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Feedback</text>
+<circle cx="657.2" cy="903.0" r="7" fill="#f47230"/>
+<text x="670.2" y="908.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Adaptation</text>
+<circle cx="657.2" cy="837.0" r="7" fill="#257de0"/>
+<text x="670.2" y="842.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Balance</text>
+<circle cx="600.0" cy="804.0" r="7" fill="#f47230"/>
+<text x="600.0" y="791.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Boundary</text>
+<text x="1000.0" y="732.0" font-size="16" fill="#191919" font-weight="600" text-anchor="middle">One place back</text>
+<text x="1000.0" y="751.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">five places on</text>
+<polygon points="942.8,837.0 942.8,903.0 1000.0,936.0 1057.2,903.0 1057.2,837.0 1000.0,804.0" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+<circle cx="1000" cy="870" r="5" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="1000.0" y="890.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">Void</text>
+<circle cx="942.8" cy="837.0" r="7" fill="#257de0"/>
+<text x="929.8" y="842.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Enantiodromia</text>
+<circle cx="942.8" cy="903.0" r="7" fill="#f47230"/>
+<text x="929.8" y="908.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Spontaneity</text>
+<circle cx="1000.0" cy="936.0" r="7" fill="#257de0"/>
+<text x="1000.0" y="960.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Growth</text>
+<circle cx="1057.2" cy="903.0" r="7" fill="#f47230"/>
+<text x="1070.2" y="908.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Capture</text>
+<circle cx="1057.2" cy="837.0" r="7" fill="#257de0"/>
+<text x="1070.2" y="842.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">Holon</text>
+<circle cx="1000.0" cy="804.0" r="7" fill="#f47230"/>
+<text x="1000.0" y="791.0" font-size="14" fill="#191919" font-weight="400" text-anchor="middle">Expand/Contract</text>
+<text x="40.0" y="1000.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">Each dot sits where its row pattern stands. Blue and orange are the two triples: Dynamics, Exchange, Polarity and Creativity, Structure, Rhythm.</text>
+<text x="40.0" y="1020.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Pattern names from the PatternDynamics charts by James Timothy Winton. The grouping into rings is computed from the charts, not part of them.</text>
+</svg>
